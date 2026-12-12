@@ -43,9 +43,9 @@
 // ============================================================================
 
 // ---- Δίκτυο -----------------------------------------------------------------
-const char *const   kWifiSsid    = "daddy";
-const char *const   kWifiPass    = "C67ED69718";
-const char *const   kPcIp        = "192.168.1.3"; // ο υπολογιστής που τρέχει το Python
+const char *const   kWifiSsid    = "WIFI-NAME";
+const char *const   kWifiPass    = "PASSWORD";
+const char *const   kPcIp        = "PC IP"; // the pc's IP address
 const int           kPcPort      = 7007;
 const unsigned long kWifiRetryMs = 5000;          // ανάμεσα σε προσπάθειες επανασύνδεσης
 
