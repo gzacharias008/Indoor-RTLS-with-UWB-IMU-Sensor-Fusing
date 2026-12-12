@@ -11,7 +11,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  *
- - Modified (2026) by Georgios Zacharias : added forceTRXOff() (see DW3000.cpp for the list of fixes)
+ - Modified (2026) by Georgios Zacharias : see DW3000.cpp for the list of fixes
 */
 
 #ifndef Morse_h
