@@ -11,7 +11,7 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  *
- * ---------------------------------------------------------------------------
+ * - Modified (2026) by Georgios ZachariasQ
  * LOCAL FIXES (search for "FIX" in this file):
  *  1. readOrWriteFullAddress(): with a 1-byte SPI header (sub address 0) the
  *     old code sent one extra uninitialised byte, i.e. it wrote random data
