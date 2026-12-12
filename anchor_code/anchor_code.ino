@@ -72,7 +72,7 @@ bool configureRadio()
 // registers (no PLL/PGF calibration, default antenna delay, ...).
 void resetRadio()
 {
-  Serial.println("[INFO] Performing full radio re-init...");
+  Serial.println("[INFO] Full radio re-init...");
   if (!configureRadio())
   {
     Serial.println("[ERROR] Radio re-init failed!");
@@ -95,7 +95,7 @@ void setup()
   DW3000.begin();
   if (!configureRadio())
   {
-    Serial.println("[ERROR] Radio setup failed, halting.");
+    Serial.println("[ERROR] Radio setup failed");
     while (1);
   }
 
